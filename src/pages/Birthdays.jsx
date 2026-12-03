@@ -2,7 +2,7 @@ import React from 'react';
 import { Cake } from 'lucide-react';
 
 const birthdays = [
-  { name: 'Фамилия Имя', date: '00.00' },
+  { name: 'Труфанов Александр', date: '06.12' },
 ];
 
 export default function Birthdays() {
